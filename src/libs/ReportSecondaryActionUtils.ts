@@ -3,6 +3,7 @@ import ONYXKEYS from '@src/ONYXKEYS';
 import type {
     BankAccountList,
     CardList,
+    ApprovalRulesByPolicyIDDerivedValue,
     OutstandingReportsByPolicyIDDerivedValue,
     PersonalDetailsList,
     Policy,
@@ -1043,8 +1044,7 @@ function getSecondaryReportActions({
     isChatReportArchived = false,
     parentReport,
     isOffline,
-    rules,
-    policyApprovalRules,
+    approvalRulesByPolicyID,
     cardList,
     areStrictPolicyRulesEnabled = true,
     isLoadingSecurityGroup = true,
@@ -1069,14 +1069,14 @@ function getSecondaryReportActions({
     parentReport?: OnyxEntry<Report>;
     /** TODO: Should be a required field in the future. Refactor issue: https://github.com/Expensify/App/issues/66407 */
     isOffline?: boolean;
-    rules: OnyxCollection<Rule>;
-    policyApprovalRules: OnyxCollection<Rule>;
+    approvalRulesByPolicyID: OnyxEntry<ApprovalRulesByPolicyIDDerivedValue>;
     cardList: OnyxEntry<CardList>;
     areStrictPolicyRulesEnabled?: boolean;
     /** Defaults to loading so callers without security-group data cannot grant member reassignment. */
     isLoadingSecurityGroup?: boolean;
 }): Array<ValueOf<typeof CONST.REPORT.SECONDARY_ACTIONS>> {
     const options: Array<ValueOf<typeof CONST.REPORT.SECONDARY_ACTIONS>> = [];
+    const policyApprovalRules = report.policyID ? approvalRulesByPolicyID?.[report.policyID] : undefined;
     const reportNameValuePairs = moveExpenseReportNameValuePairs?.[`${ONYXKEYS.COLLECTION.REPORT_NAME_VALUE_PAIRS}${report.reportID}`];
 
     const isExported = isExportedUtils(reportActions, report);
@@ -1230,7 +1230,7 @@ function getSecondaryReportActions({
                 reportNameValuePairs: moveExpenseReportNameValuePairs,
                 transaction,
                 reportActions,
-                rules,
+                rules: Object.values(approvalRulesByPolicyID ?? {}).reduce<NonNullable<OnyxCollection<Rule>>>((allRules, rules) => Object.assign(allRules, rules), {}),
             });
             const canUserPerformWriteAction = canUserPerformWriteActionReportUtils(report, isChatReportArchived);
 

@@ -1,0 +1,650 @@
+bucket	file	line	code	named_in_issue	hand	reach(ios,android)	why	message
+step4	src/components/AutoCompleteSuggestions/BaseAutoCompleteSuggestions.tsx	17	TS2614			IA	platform signature / export mismatch	Module '"./AutoCompleteSuggestionsPortal"' has no exported member 'AutoCompleteSuggestionsPortalProps'. Did you mean to use 'import AutoCompleteSuggestionsPortalProps from "./AutoCompleteSuggestionsPo
+step4	src/components/DropZone/DualDropZone.tsx	52	TS2322			IA	platform signature / export mismatch	Type '{ onDrop: () => void; children: Element; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/components/EditableCell/EditableCell.tsx	95	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/FlashList/index.tsx	10	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/FlatList/FlatList/index.ios.tsx	39	TS2554			I-	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/FocusableMenuItem.tsx	21	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/HeaderWithBackButton/types.ts	4	TS2614			--	platform signature / export mismatch	Module '"@hooks/useSingleExecution"' has no exported member 'Action'. Did you mean to use 'import Action from "@hooks/useSingleExecution"' instead?
+step4	src/components/ImportSpreadsheet.tsx	315	TS2322			IA	platform signature / export mismatch	Type '{ onDrop: (e: any) => void; children: Element; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/components/ImportSpreadsheet.tsx	315	TS7006			IA	follow-on (TS7006) of the file's step4 errors	Parameter 'e' implicitly has an 'any' type.
+step4	src/components/KeyboardDismissibleFlatList/index.tsx	14	TS2554			-A	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/MenuItem.tsx	546	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/MenuItem.tsx	694	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/MenuItem.tsx	756	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/MenuItem.tsx	759	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/layout/MenuItemRoot.tsx	116	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/layout/MenuItemRoot.tsx	148	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/layout/MenuItemRoot.tsx	176	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MenuItem/layout/MenuItemRoot.tsx	179	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/MoneyRequestReportView/MoneyRequestReportTransactionItem.tsx	244	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Navigation/NavigationTabBar/index.tsx	150	TS2322			IA	platform signature / export mismatch	Type '{ isSidebarHovered: boolean; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/components/PopoverMenu/v2/rows/useFocusableRow.ts	51	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 2.
+step4	src/components/ReportActionItem/MoneyRequestReceiptView.tsx	227	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ReportActionItem/MoneyRequestReceiptView.tsx	856	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ReportActionItem/MoneyRequestReceiptView.tsx	859	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ScreenWrapper/ScreenWrapperContainer.tsx	116	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ScreenWrapper/ScreenWrapperContainer.tsx	136	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ScreenWrapper/index.tsx	209	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchList/ListItem/GroupHeader.tsx	369	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/Search/SearchList/ListItem/GroupHeader.tsx	439	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchList/ListItem/TransactionGroupListExpanded.tsx	351	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchList/ListItem/TransactionGroupListItem.tsx	461	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/Search/SearchList/ListItem/TransactionGroupListItem.tsx	542	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemNarrow.tsx	60	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemNarrow.tsx	132	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemWide.tsx	65	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/Search/SearchList/ListItem/TransactionListItem/TransactionListItemWide.tsx	179	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchRouter/SearchRouterContext.tsx	85	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchRouter/SearchRouterContext.tsx	96	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/SearchRouter/SearchRouterContext.tsx	122	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Search/primitives/HorizontalTableScroll.tsx	142	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 4.
+step4	src/components/Search/primitives/HorizontalTableScroll.tsx	143	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	75	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	169	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/SidePanel/useSidePanelDockProgress.ts	21	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/SidePanel/useSidePanelDockProgress.ts	22	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/SidePanel/useSidePanelDockProgress.ts	48	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/SidePanel/useSidePanelDockProgress.ts	48	TS7006			IA	follow-on (TS7006) of the file's step4 errors	Parameter 'liveWidth' implicitly has an 'any' type.
+step4	src/components/Table/TableRow.tsx	378	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/Table/TableRow.tsx	396	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/ThemeProvider.tsx	35	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 2.
+step4	src/components/ThemeProvider.tsx	35	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/TransactionItemRow/DataCells/ReceiptCell.tsx	122	TS2322			IA	platform signature / export mismatch	Type '{ source: ReceiptSource; hovered: boolean; isEReceipt: boolean; transactionItem: { amount: number; accountant?: Accountant | undefined; convertedAmount?: number | undefined; ... 73 more ...; tra
+step4	src/components/WideRHPContextProvider/useRHPWidth/index.native.ts	1	TS2614			IA	platform signature / export mismatch	Module '".."' has no exported member 'RHPWidth'. Did you mean to use 'import RHPWidth from ".."' instead?
+step4	src/components/WorkspaceListLayout.tsx	112	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/utils/getContextMenuAccessibilityHint.ts	12	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/components/utils/getContextMenuAccessibilityProps.ts	16	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useCloseDomainAccountModal.ts	50	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useCloseDomainAccountModal.ts	60	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useContactImport.ts	69	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useContactImportNew.ts	54	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useIsPlatformMuted.ts	11	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/hooks/useOdometerReceiptStitcher/index.ts	53	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 5.
+step4	src/hooks/useRestoreWorkspacesTabOnNavigate.ts	53	TS2339		yes	IA	[hand] native lastVisitedTabPathUtils returns a narrower type (never) than web; callers read .routes (+3 follow-on TS7006)	Property 'routes' does not exist on type 'never'.
+step4	src/hooks/useRestoreWorkspacesTabOnNavigate.ts	53	TS7006		yes	IA	[hand] native lastVisitedTabPathUtils returns a narrower type (never) than web; callers read .routes (+3 follow-on TS7006)	Parameter 'route' implicitly has an 'any' type.
+step4	src/hooks/useRestoreWorkspacesTabOnNavigate.ts	54	TS7006		yes	IA	[hand] native lastVisitedTabPathUtils returns a narrower type (never) than web; callers read .routes (+3 follow-on TS7006)	Parameter 'route' implicitly has an 'any' type.
+step4	src/hooks/useRestoreWorkspacesTabOnNavigate.ts	55	TS7006		yes	IA	[hand] native lastVisitedTabPathUtils returns a narrower type (never) than web; callers read .routes (+3 follow-on TS7006)	Parameter 'route' implicitly has an 'any' type.
+step4	src/libs/Navigation/AppNavigator/Navigators/Overlay/RHPOverlay.tsx	15	TS2322			IA	platform signature / export mismatch	Type '{ onPress?: (() => void) | undefined; progress?: OverlayStylesParams | undefined; positionLeftValue?: OverlayPositionValue | undefined; ... 4 more ...; maxOpacity: 0.5; }' is not assignable to t
+step4	src/libs/Navigation/AppNavigator/Navigators/SearchFullscreenNavigator.tsx	89	TS2322			IA	platform signature / export mismatch	Type '{ shouldStayUnfrozen: boolean; children: Element; }' is not assignable to type 'IntrinsicAttributes & ChildrenProps'.
+step4	src/libs/Navigation/AppNavigator/createWorkspaceNavigator/WorkspaceRouter.ts	23	TS2339		yes	IA	[hand] same lastVisitedTabPathUtils signature mismatch (+2 follow-on TS7006)	Property 'routes' does not exist on type 'never'.
+step4	src/libs/Navigation/AppNavigator/createWorkspaceNavigator/WorkspaceRouter.ts	23	TS7006		yes	IA	[hand] same lastVisitedTabPathUtils signature mismatch (+2 follow-on TS7006)	Parameter 'r' implicitly has an 'any' type.
+step4	src/libs/Navigation/AppNavigator/createWorkspaceNavigator/WorkspaceRouter.ts	23	TS7006		yes	IA	[hand] same lastVisitedTabPathUtils signature mismatch (+2 follow-on TS7006)	Parameter 'r' implicitly has an 'any' type.
+step4	src/libs/Navigation/AppNavigator/useModalCardStyleInterpolator.ts	59	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/libs/Sound/BaseSound.ts	15	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/libs/validateAttachmentFile.ts	55	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/Insights/InsightsDashboard.tsx	413	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/Search/SearchPageNarrow/index.tsx	120	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/TransactionMerge/MergeTransactionItem.tsx	47	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/pages/UnreportedExpenseListItem.tsx	60	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 3.
+step4	src/pages/domain/DomainInitialPage.tsx	48	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/home/HomePage.tsx	55	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/inbox/ReportScreen.tsx	118	TS2322			IA	platform signature / export mismatch	Type '{ shouldWrap: boolean; children: Element; }' is not assignable to type 'IntrinsicAttributes & WideRHPOverlayWrapperProps'.
+step4	src/pages/inbox/WideRHPReceiptPanel.tsx	3	TS2614			IA	platform signature / export mismatch	Module '"@components/WideRHPContextProvider"' has no exported member 'RHPWidth'. Did you mean to use 'import RHPWidth from "@components/WideRHPContextProvider"' instead?
+step4	src/pages/inbox/report/ReportActionCompose/ComposerDropZone.tsx	47	TS2322			IA	platform signature / export mismatch	Type '{ onDrop: (dragEvent: DragEvent) => void; children: Element; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/inbox/report/ReportActionCompose/ComposerDropZone.tsx	104	TS2322			IA	platform signature / export mismatch	Type '{ onDrop: (dragEvent: DragEvent) => void; children: Element; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/inbox/report/comment/TextCommentFragment.tsx	130	TS2322			IA	platform signature / export mismatch	Type '{ text: string; displayAsGroup: boolean; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/inbox/sidebar/BaseSidebarScreen.tsx	27	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/inbox/sidebar/BaseSidebarScreen.tsx	75	TS2322			IA	platform signature / export mismatch	Type '{ selectedTab: "INBOX"; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/iou/request/step/DistanceMapTabContent.tsx	106	TS2322		yes	IA	[hand] DraggableList native/web ref type disagree (ScrollView vs FlatList)	Type 'RefObject<ScrollView | null>' is not assignable to type 'ForwardedRef<FlatList<string>> | undefined'.
+step4	src/pages/iou/request/step/IOURequestStepConfirmation/index.tsx	766	TS2322			IA	platform signature / export mismatch	Type '{ onDrop: (e: DragEvent) => void; children: Element; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/iou/request/step/IOURequestStepDistanceOdometer.tsx	209	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 5.
+step4	src/pages/iou/request/step/IOURequestStepDistanceOdometer.tsx	209	TS7031			IA	follow-on (TS7031) of the file's step4 errors	Binding element 'shouldResetLocalState' implicitly has an 'any' type.
+step4	src/pages/iou/request/step/IOURequestStepScan/components/Camera/index.native.tsx	235	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/media/AttachmentModalScreen/routes/TransactionReceiptModalContent.tsx	144	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 4.
+step4	src/pages/settings/InitialSettingsPage.tsx	65	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/settings/InitialSettingsPage.tsx	241	TS2322			IA	platform signature / export mismatch	Type '{ selectedTab: "SETTINGS"; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/settings/Preferences/PreferencesPage.tsx	45	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/settings/Subscription/DynamicCardAuthenticationPage.tsx	64	TS2322			IA	platform signature / export mismatch	Type '{ onAuthenticationComplete: () => void; onClose: () => void; }' is not assignable to type 'IntrinsicAttributes'.
+step4	src/pages/signin/SignInPageLayout/index.tsx	86	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 2.
+step4	src/pages/signin/SignInPageLayout/index.tsx	86	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 2.
+step4	src/pages/workspace/WorkspaceInitialPage.tsx	90	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step4	src/pages/workspace/accounting/digits/DigitsExistingConnectionsPage.tsx	71	TS2554			IA	platform signature / export mismatch	Expected 1 arguments, but got 2.
+step4	src/pages/workspace/accounting/netsuite/NetSuiteTokenInput/subPages/NetSuiteTokenInputForm.tsx	64	TS2554			IA	platform signature / export mismatch	Expected 3-4 arguments, but got 5.
+step4	src/pages/workspace/accounting/qbd/utils.ts	10	TS2554			IA	platform signature / export mismatch	Expected 0 arguments, but got 1.
+step5	src/components/AnchorForCommentsOnly/BaseAnchorForCommentsOnly.tsx	89	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/AutoCompleteSuggestions/AutoCompleteSuggestionsPortal/TransparentOverlay/TransparentOverlay.tsx	40	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/AvatarWithDisplayName.tsx	304	TS2339			IA	input ref / Pressable event+ref type	Property 'stopPropagation' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Button/Button.tsx	80	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Button/Button.tsx	80	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Button/Button.tsx	81	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Composer/implementation/index.native.tsx	109	TS2322		yes	IA	[hand] BaseTextInputRef includes HTMLFormElement	Type 'HTMLFormElement | null' is not assignable to type 'TextInput | null'.
+step5	src/components/DatePicker/index.tsx	134	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/DatePicker/index.tsx	170	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/DialogLabelContext.tsx	75	TS2339			IA	input ref / Pressable event+ref type	Property 'getAttribute' does not exist on type 'HTMLElement | View'.
+step5	src/components/DialogLabelContext.tsx	75	TS2339			IA	input ref / Pressable event+ref type	Property 'getAttribute' does not exist on type 'HTMLElement | View'.
+step5	src/components/EditableCell/InlineNumberEditCell.tsx	101	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/EditableCell/InlineNumberEditCell.tsx	109	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/EditableCell/InlineNumberEditCell.tsx	114	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/EditableCell/InlineTextEditCell.tsx	70	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/EmojiPicker/EmojiPicker.tsx	126	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | TextInput | View'.
+step5	src/components/EmojiPicker/EmojiPicker.tsx	196	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/FloatingActionButton.tsx	87	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/components/FloatingActionButton.tsx	97	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/components/FloatingReceiptButton.tsx	41	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/components/Header/primitives/HeaderDownloadButton.tsx	43	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/HeaderWithBackButton/index.tsx	268	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/KYCWall/BaseKYCWall.tsx	360	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/KeypadAmountEditor/KeypadAmountEditor.tsx	43	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/LHNOptionsList/OptionRowLHN/OptionRow/Pressable.tsx	103	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/MenuItem.tsx	680	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/MenuItem.tsx	681	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/isKeyboardActivatedClick.ts	5	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/layout/MenuItemRoot.tsx	135	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/layout/MenuItemRoot.tsx	135	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItem/layout/MenuItemRoot.tsx	136	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MenuItemList.tsx	95	TS2345			IA	input ref / Pressable event+ref type	Argument of type '((event: GestureResponderEvent | KeyboardEvent) => void | Promise<void>) | undefined' is not assignable to parameter of type 'Action<[event: GestureResponderEvent | KeyboardEvent]>'.
+step5	src/components/Modal/BaseModal.tsx	421	TS2322			IA	input ref / Pressable event+ref type	Type '{ onPress: (e?: GestureResponderEvent | KeyboardEvent | undefined) => void; }' is not assignable to type 'IntrinsicAttributes'.
+step5	src/components/MoneyRequestConfirmationList/sections/AmountField.tsx	182	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/MoneyRequestReportView/MoneyRequestReportTransactionsNavigation.tsx	381	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MoneyRequestReportView/MoneyRequestReportTransactionsNavigation.tsx	453	TS2339			IA	input ref / Pressable event+ref type	Property 'defaultPrevented' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MoneyRequestReportView/MoneyRequestReportTransactionsNavigation.tsx	464	TS2339			IA	input ref / Pressable event+ref type	Property 'defaultPrevented' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/MoneyRequestReportView/ReportFieldInlineInput.tsx	300	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/NumberWithSymbolForm.tsx	287	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/NumberWithSymbolForm.tsx	387	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/NumberWithSymbolForm.tsx	410	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/NumberWithSymbolForm.tsx	420	TS2339			IA	input ref / Pressable event+ref type	Property 'value' does not exist on type 'BaseTextInputRef'.
+step5	src/components/NumberWithSymbolForm.tsx	744	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/OptionRow.tsx	168	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/PDFView/PDFPasswordForm.tsx	71	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/PopoverMenu/index.tsx	742	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/PopoverMenu/v2/root/Trigger.tsx	28	TS2339			IA	input ref / Pressable event+ref type	Property 'defaultPrevented' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/PopoverMenu/v2/sub/SubBackButton.tsx	44	TS2339			IA	input ref / Pressable event+ref type	Property 'defaultPrevented' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/PopoverMenu/v2/sub/SubTrigger.tsx	45	TS2339			IA	input ref / Pressable event+ref type	Property 'defaultPrevented' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Pressable/GenericPressable/implementation/BaseGenericPressable.tsx	135	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/components/Pressable/GenericPressable/implementation/BaseGenericPressable.tsx	154	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/components/ReportActionItem/MoneyRequestView.tsx	718	TS2339			IA	input ref / Pressable event+ref type	Property 'stopPropagation' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/ReportActionItem/MoneyRequestViewFields/useSavedAmountInput.ts	146	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ReportActionItem/SupportTicketPreview.tsx	95	TS2339			IA	input ref / Pressable event+ref type	Property 'stopPropagation' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/ReportActionItem/TaskView.tsx	160	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/ReportActionItem/TaskView.tsx	161	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/Search/FilterComponents/AdvancedFilters/AmountFilterContent.tsx	73	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/Search/FilterComponents/AdvancedFilters/AmountFilterContent.tsx	159	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/Search/SearchAutocompleteInput.tsx	106	TS2345			IA	input ref / Pressable event+ref type	Argument of type 'RefObject<BaseTextInputRef | null>' is not assignable to parameter of type 'RefObject<Pick<AnimatedTextInputRef, "focus"> | null>'.
+step5	src/components/Search/SearchPageHeader/SearchAdvancedFiltersButton.tsx	101	TS2322			IA	input ref / Pressable event+ref type	Type '{ queryJSON: SearchQueryJSON; closeOverlay: () => void; filterSearchInputRef: RefObject<BaseTextInputRef | null>; }' is not assignable to type 'IntrinsicAttributes'.
+step5	src/components/Search/SearchPageHeader/SearchAdvancedFiltersButton.tsx	115	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/SelectionButton.tsx	154	TS2339			IA	input ref / Pressable event+ref type	Property 'type' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	140	TS2339			IA	input ref / Pressable event+ref type	Property 'stopPropagation' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/SelectionList/hooks/useSelectionListTextInput.ts	25	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/SelectionList/hooks/useSelectionListTextInput.ts	33	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'HTMLElement | View'.
+step5	src/components/Table/TableFilterBar/TableSearchBar.tsx	52	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/Table/TableFilterBar/TableSearchBar.tsx	60	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/TimePicker/TimePicker.tsx	627	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TimePicker/TimePicker.tsx	632	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TimePicker/TimePicker.tsx	637	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TimePicker/TimePicker.tsx	644	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TimePicker/TimePicker.tsx	649	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TimePicker/TimePicker.tsx	654	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/components/TransactionItemRow/DataCells/EditableTotalAmountInput.tsx	140	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/TransactionItemRow/DataCells/TotalCell.tsx	110	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/TransactionItemRow/DataCells/TotalCell.tsx	125	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	202	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	210	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	227	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	237	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	296	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	412	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	450	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	456	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	460	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/ValidateCodeInput.tsx	472	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/components/VideoPlayer/BaseVideoPlayer.tsx	639	TS2339			IA	input ref / Pressable event+ref type	Property 'addEventListener' does not exist on type 'HTMLDivElement | View'.
+step5	src/components/VideoPlayer/BaseVideoPlayer.tsx	644	TS2339			IA	input ref / Pressable event+ref type	Property 'removeEventListener' does not exist on type 'HTMLDivElement | View'.
+step5	src/components/VideoPlayer/VideoPlayerControls/index.tsx	70	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/hooks/useListKeyboardNav.ts	65	TS2339			IA	input ref / Pressable event+ref type	Property 'contains' does not exist on type 'HTMLElement | View'.
+step5	src/hooks/useListKeyboardNav.ts	75	TS2339			IA	input ref / Pressable event+ref type	Property 'addEventListener' does not exist on type 'HTMLElement | View'.
+step5	src/hooks/useListKeyboardNav.ts	76	TS2339			IA	input ref / Pressable event+ref type	Property 'addEventListener' does not exist on type 'HTMLElement | View'.
+step5	src/hooks/useListKeyboardNav.ts	78	TS2339			IA	input ref / Pressable event+ref type	Property 'removeEventListener' does not exist on type 'HTMLElement | View'.
+step5	src/hooks/useListKeyboardNav.ts	79	TS2339			IA	input ref / Pressable event+ref type	Property 'removeEventListener' does not exist on type 'HTMLElement | View'.
+step5	src/hooks/useSuppressSpaceScroll.ts	10	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/hooks/useSyncFocus/useSyncFocusImplementation.ts	25	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'HTMLElement | View'.
+step5	src/libs/updateMultilineInputRange/index.ts	17	TS2339			-A	input ref / Pressable event+ref type	Property 'setSelectionRange' does not exist on type '(HTMLInputElement | TextInput | BaseTextInputRef | WebComposerRef) & Record<"value", unknown>'.
+step5	src/libs/updateMultilineInputRange/index.ts	23	TS2339			-A	input ref / Pressable event+ref type	Property 'scrollTop' does not exist on type '(HTMLInputElement | TextInput | BaseTextInputRef | WebComposerRef) & Record<"value", unknown>'.
+step5	src/libs/updateMultilineInputRange/index.ts	23	TS2339			-A	input ref / Pressable event+ref type	Property 'scrollHeight' does not exist on type '(HTMLInputElement | TextInput | BaseTextInputRef | WebComposerRef) & Record<"value", unknown>'.
+step5	src/pages/RoomDescriptionPage.tsx	88	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/home/ForYouSection/ConciergePromptBox.tsx	309	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/home/ForYouSection/ConciergePromptBox.tsx	310	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | View'.
+step5	src/pages/inbox/ReactionListWrapper.tsx	24	TS2339			IA	input ref / Pressable event+ref type	Property 'getBoundingClientRect' does not exist on type 'HTMLDivElement | Text | View'.
+step5	src/pages/inbox/report/ReportActionCompose/AttachmentPickerWithMenuItems.tsx	442	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/inbox/report/ReportActionCompose/AttachmentPickerWithMenuItems.tsx	449	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'HTMLDivElement | View'.
+step5	src/pages/inbox/report/ReportActionCompose/ComposerSendButton.tsx	61	TS2339		yes	IA	[hand] setAttribute on the Pressable ref (R2 lists setAttribute reads)	Property 'setAttribute' does not exist on type 'View'.
+step5	src/pages/inbox/report/ReportActionCompose/ExpandCollapseButton.tsx	60	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/iou/request/step/DynamicIOURequestStepDistanceManual.tsx	174	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/DynamicIOURequestStepDistanceManual.tsx	206	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/DynamicIOURequestStepTaxAmountPage.tsx	88	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepAmount.tsx	163	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepAmount.tsx	192	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepAmount.tsx	306	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepHours.tsx	104	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepHours.tsx	109	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/iou/request/step/IOURequestStepTimeRate.tsx	57	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/settings/Agents/Fields/DynamicEditPromptPage.tsx	84	TS2339			IA	input ref / Pressable event+ref type	Property 'target' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/settings/Copilot/CopilotPage.tsx	160	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/settings/Profile/AgentAIPromptSection.tsx	133	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/settings/Profile/AgentAIPromptSection.tsx	148	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/settings/Profile/AgentAIPromptSection.tsx	153	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/settings/Subscription/CardSection/BillingBanner/EarlyRenewalBillingBanner/index.tsx	49	TS2322			IA	input ref / Pressable event+ref type	Type '() => Promise<ModalStateChangePayload<ModalAction>>' is not assignable to type '(event?: GestureResponderEvent | KeyboardEvent | undefined, startWithLoading?: StartWithLoading | undefined) => vo
+step5	src/pages/settings/Wallet/WalletPage/index.tsx	199	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/settings/Wallet/WalletPage/index.tsx	300	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/signin/LoginForm/BaseLoginForm.tsx	182	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/signin/LoginForm/BaseLoginForm.tsx	184	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/signin/LoginForm/BaseLoginForm.tsx	199	TS2339			IA	input ref / Pressable event+ref type	Property 'blur' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/signin/LoginForm/BaseLoginForm.tsx	206	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/signin/LoginForm/BaseLoginForm.tsx	223	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step5	src/pages/signin/Socials.tsx	75	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/workspace/companyCards/addNew/ImportFromFileStep.tsx	122	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/workspace/invoices/WorkspaceInvoiceVBASection.tsx	99	TS2339			IA	input ref / Pressable event+ref type	Property 'currentTarget' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/workspace/members/ImportedMembersConfirmationPage.tsx	92	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/workspace/members/WorkspaceInviteMessageComponent.tsx	379	TS2339			IA	input ref / Pressable event+ref type	Property 'preventDefault' does not exist on type 'GestureResponderEvent | KeyboardEvent'.
+step5	src/pages/workspace/taxes/WorkspaceCreateTaxValuePage.tsx	50	TS2339			IA	input ref / Pressable event+ref type	Property 'focus' does not exist on type 'BaseTextInputRef'.
+step6	src/components/AddPlaidBankAccount.tsx	187	TS2304			IA	DOM type in shared type position	Cannot find name 'ErrorEvent'.
+step6	src/components/AnchorForCommentsOnly/BaseAnchorForCommentsOnly.tsx	75	TS2322		yes	IA	[hand] style typing: augmented TextStyle.cursor (string) vs ViewStyle.cursor (CursorValue)	Type 'false | TextStyle' is not assignable to type 'readonly (ViewStyle | Falsy)[] | RecursiveArray<ViewStyle | Falsy> | ViewStyle | Falsy'.
+step6	src/components/Form/FormProvider.tsx	527	TS2638		yes	IA	[hand] 'in' check on nativeEvent of a DOM FocusEvent (relatedTarget)	Type '{}' may represent a primitive value, which is not permitted as the right operand of the 'in' operator.
+step6	src/components/HTMLEngineProvider/HTMLRenderers/AccountManagerLinkRenderer.tsx	49	TS2322		yes	IA	[hand] style typing: render-html NativeTextStyles vs augmented TextStyle (userSelect) - downstream of the web augmentation	Type 'NativeTextStyles' is not assignable to type 'readonly (TextStyle | Falsy)[] | RecursiveArray<TextStyle | Falsy> | TextStyle | Falsy'.
+step6	src/components/HTMLEngineProvider/HTMLRenderers/ConciergeLinkRenderer.tsx	81	TS2322		yes	IA	[hand] style typing: NativeTextStyles vs augmented TextStyle (userSelect)	Type 'NativeTextStyles' is not assignable to type 'readonly (TextStyle | Falsy)[] | RecursiveArray<TextStyle | Falsy> | TextStyle | Falsy'.
+step6	src/components/HTMLEngineProvider/HTMLRenderers/MentionHereRenderer.tsx	22	TS2322		yes	IA	[hand] style typing: augmented TextStyle (userSelect)	Type '{ appearance?: Appearance | undefined; colorScheme?: ColorScheme | undefined; justifyItems?: JustifyItems | undefined; overflowAnchor?: OverflowAnchor | undefined; ... 149 more ...; textDecorati
+step6	src/components/HTMLEngineProvider/HTMLRenderers/MentionReportRenderer/index.tsx	83	TS2322		yes	IA	[hand] style typing: augmented TextStyle (userSelect)	Type '(TextStyle | { color: string; fontFamily: string; textDecorationLine: "none" | "underline"; } | { appearance?: Appearance | undefined; colorScheme?: ColorScheme | undefined; ... 151 more ...; te
+step6	src/components/HTMLEngineProvider/HTMLRenderers/RBRRenderer.tsx	27	TS2322		yes	IA	[hand] style typing: NativeTextStyles vs augmented TextStyle (userSelect)	Type 'NativeTextStyles' is not assignable to type 'readonly (TextStyle | Falsy)[] | RecursiveArray<TextStyle | Falsy> | TextStyle | Falsy'.
+step6	src/components/HTMLEngineProvider/HTMLRenderers/ShortMentionRenderer.tsx	30	TS2322		yes	IA	[hand] style typing: NativeTextStyles vs augmented TextStyle (userSelect)	Type 'NativeTextStyles' is not assignable to type 'StyleProp<TextStyle>'.
+step6	src/components/HTMLEngineProvider/HTMLRenderers/TransactionHistoryLinkRenderer.tsx	34	TS2322		yes	IA	[hand] style typing: NativeTextStyles vs augmented TextStyle (userSelect)	Type 'NativeTextStyles' is not assignable to type 'readonly (TextStyle | Falsy)[] | RecursiveArray<TextStyle | Falsy> | TextStyle | Falsy'.
+step6	src/components/KeypadAmountEditor/layout/KeypadAmountLayout.tsx	61	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'MouseEvent'.
+step6	src/components/Modal/ReanimatedModal/index.tsx	89	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/Modal/ReanimatedModal/index.tsx	92	TS2339			IA	DOM type in shared type position	Property 'stopImmediatePropagation' does not exist on type 'KeyboardEvent'.
+step6	src/components/MultifactorAuthentication/useMFACancelOnEscape/index.ts	19	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/MultifactorAuthentication/useMFACancelOnEscape/index.ts	20	TS2339			IA	DOM type in shared type position	Property 'stopImmediatePropagation' does not exist on type 'KeyboardEvent'.
+step6	src/components/NumberWithSymbolForm.tsx	275	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'MouseEvent'.
+step6	src/components/PlaidLink/types.ts	11	TS2304			--	DOM type in shared type position	Cannot find name 'ErrorEvent'.
+step6	src/components/PopoverMenu/index.tsx	534	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/PopoverMenu/index.tsx	543	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/Pressable/GenericPressable/implementation/BaseGenericPressable.tsx	214	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/Search/FilterComponents/AdvancedFilters/FilterList.tsx	170	TS2322		yes	IA	[hand] React/DOM MouseEventHandler in a shared prop type	Type '((event: { nativeEvent: { clientX: number; }; }) => void) | undefined' is not assignable to type 'MouseEventHandler | undefined'.
+step6	src/components/SelectionButton.tsx	137	TS2339			IA	DOM type in shared type position	Property 'code' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionButton.tsx	137	TS2339			IA	DOM type in shared type position	Property 'code' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionButton.tsx	141	TS2339			IA	DOM type in shared type position	Property 'code' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	85	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	86	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	87	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	88	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/SelectionList/hooks/useSelectionListKeyboardFocus.ts	76	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/TextInput/BaseTextInput/index.tsx	23	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/components/TextInput/BaseTextInput/index.tsx	27	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/components/TextInput/TextInputMeasurement/index.tsx	34	TS2769		yes	IA	[hand] style typing: TextStyle not assignable to ViewStyle under the augmentation	No overload matches this call.
+step6	src/components/ValidateCodeInput.tsx	51	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'ClipboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	53	TS2339			IA	DOM type in shared type position	Property 'clipboardData' does not exist on type 'ClipboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	357	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	357	TS2339			IA	DOM type in shared type position	Property 'altKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	357	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	357	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	371	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	378	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/components/ValidateCodeInput.tsx	379	TS2339			IA	DOM type in shared type position	Property 'stopPropagation' does not exist on type 'KeyboardEvent'.
+step6	src/components/VideoPlayer/BaseVideoPlayer.tsx	275	TS2339			IA	DOM type in shared type position	Property 'stopPropagation' does not exist on type 'WheelEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	56	TS2339			IA	DOM type in shared type position	Property 'defaultPrevented' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	56	TS2339			IA	DOM type in shared type position	Property 'clipboardData' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	56	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	70	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	71	TS2339			IA	DOM type in shared type position	Property 'clipboardData' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	73	TS2339			IA	DOM type in shared type position	Property 'clipboardData' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useCopySelectionEvent.ts	75	TS2339			IA	DOM type in shared type position	Property 'clipboardData' does not exist on type 'ClipboardEvent'.
+step6	src/hooks/useFilesValidation.tsx	53	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/hooks/useFilesValidation.tsx	69	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/hooks/useFilesValidation.tsx	256	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/hooks/useFilesValidation.tsx	456	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/hooks/useListKeyboardNav.ts	56	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'FocusEvent'.
+step6	src/hooks/useListKeyboardNav.ts	65	TS2339			IA	DOM type in shared type position	Property 'relatedTarget' does not exist on type 'FocusEvent'.
+step6	src/hooks/useListKeyboardNav.ts	65	TS2339			IA	DOM type in shared type position	Property 'relatedTarget' does not exist on type 'FocusEvent'.
+step6	src/hooks/useListKeyboardNav.ts	71	TS2339			IA	DOM type in shared type position	Property 'relatedTarget' does not exist on type 'FocusEvent'.
+step6	src/hooks/useReceiptScanDrop.tsx	129	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/hooks/useReceiptScanDrop.tsx	135	TS18046		yes	IA	[hand] follow-on of DataTransferItem being unknown	'file' is of type 'unknown'.
+step6	src/hooks/useReceiptScanDrop.tsx	135	TS2345		yes	IA	[hand] follow-on of DataTransferItem being unknown	Argument of type 'unknown' is not assignable to parameter of type 'Blob'.
+step6	src/hooks/useReceiptScanDrop.tsx	138	TS2345		yes	IA	[hand] follow-on of DataTransferItem being unknown	Argument of type 'unknown[]' is not assignable to parameter of type 'FileObject[]'.
+step6	src/hooks/useReceiptScanDrop.tsx	138	TS2339		yes	IA	[hand] follow-on of DataTransferItem being unknown	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/libs/Accessibility/moveAccessibilityFocus/types.ts	4	TS2552			--	DOM type in shared type position	Cannot find name 'HTMLOrSVGElement'. Did you mean 'HTMLElement'?
+step6	src/libs/DragAndDropUtils.ts	5	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/libs/DragAndDropUtils.ts	5	TS7006			IA	follow-on (TS7006) of the file's step6 errors	Parameter 'type' implicitly has an 'any' type.
+step6	src/libs/MultifactorAuthentication/shared/challengeTypes.ts	31	TS2304			--	DOM type in shared type position	Cannot find name 'PublicKeyCredentialType'.
+step6	src/libs/MultifactorAuthentication/shared/challengeTypes.ts	55	TS2304			--	DOM type in shared type position	Cannot find name 'UserVerificationRequirement'.
+step6	src/libs/Navigation/types.ts	1427	TS2552			--	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/libs/ReportUtils.ts	13545	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/ReportUtils.ts	13550	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
+step6	src/libs/ReportUtils.ts	13550	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
+step6	src/libs/ReportUtils.ts	13554	TS2339			IA	DOM type in shared type position	Property 'code' does not exist on type 'KeyboardEvent'.
+step6	src/libs/fileDownload/FileUtils.ts	999	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/libs/hadTabNavigation.ts	16	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	19	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	24	TS2339			IA	DOM type in shared type position	Property 'getModifierState' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	24	TS2339			IA	DOM type in shared type position	Property 'getModifierState' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	25	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	25	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	25	TS2339			IA	DOM type in shared type position	Property 'altKey' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	28	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	28	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	28	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	28	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/libs/hadTabNavigation.ts	33	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'KeyboardEvent'.
+step6	src/libs/validateAttachmentFile.ts	36	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/libs/validateAttachmentFile.ts	160	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/pages/inbox/report/ContextMenu/PopoverReportActionContextMenu.tsx	249	TS2339			IA	DOM type in shared type position	Property 'pageX' does not exist on type 'MouseEvent | NativeTouchEvent'.
+step6	src/pages/inbox/report/ContextMenu/PopoverReportActionContextMenu.tsx	249	TS2339			IA	DOM type in shared type position	Property 'pageY' does not exist on type 'MouseEvent | NativeTouchEvent'.
+step6	src/pages/inbox/report/ContextMenu/PopoverReportActionContextMenu.tsx	251	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'GestureResponderEvent | MouseEvent'.
+step6	src/pages/inbox/report/ContextMenu/PopoverReportActionContextMenu.tsx	253	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'GestureResponderEvent | MouseEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	583	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	583	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	584	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	590	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	591	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	596	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	784	TS2339			IA	DOM type in shared type position	Property 'target' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	136	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	136	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	136	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	137	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	144	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionEmoji.tsx	145	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	340	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	340	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	340	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	341	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	348	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/SuggestionMention.tsx	349	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/useAttachmentPicker.ts	45	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/pages/inbox/report/ReportActionCompose/useAttachmentPicker.ts	90	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/useAttachmentPicker.ts	111	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/pages/inbox/report/ReportActionCompose/useComposerFocus.ts	47	TS2339			IA	DOM type in shared type position	Property 'relatedTarget' does not exist on type 'FocusEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/useComposerFocus.ts	47	TS2339			IA	DOM type in shared type position	Property 'relatedTarget' does not exist on type 'FocusEvent'.
+step6	src/pages/inbox/report/ReportActionCompose/useReceiptDrop.ts	137	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	300	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	301	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent | TextInputKeyPressEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	305	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	305	TS2339			IA	DOM type in shared type position	Property 'shiftKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	306	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent | TextInputKeyPressEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	308	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	309	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent | TextInputKeyPressEvent'.
+step6	src/pages/inbox/report/ReportActionItemThread.tsx	118	TS2769		yes	IA	[hand] style typing: augmented TextStyle.cursor vs ViewStyle.cursor	No overload matches this call.
+step6	src/pages/iou/request/step/DynamicIOURequestStepTime.tsx	43	TS2304		yes	IA	[hand] R3: missing Report import binds to DOM Report on web	Cannot find name 'Report'.
+step6	src/pages/iou/request/step/IOURequestStepConfirmation/index.tsx	579	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/pages/iou/request/step/IOURequestStepConfirmation/index.tsx	582	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
+step6	src/pages/iou/request/step/IOURequestStepScan/components/Camera/types.ts	18	TS2552			--	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/pages/iou/request/step/IOURequestStepScan/components/ScannerControlsBar.tsx	54	TS2552			IA	DOM type in shared type position	Cannot find name 'DataTransferItem'. Did you mean 'DataTransfer'?
+step6	src/pages/settings/Agents/DynamicAddAgentPage.tsx	103	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/settings/Agents/DynamicAddAgentPage.tsx	103	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/settings/Agents/DynamicAddAgentPage.tsx	105	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/settings/Profile/AgentAIPromptSection.tsx	180	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
+step6	src/pages/settings/Profile/AgentAIPromptSection.tsx	180	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/settings/Profile/AgentAIPromptSection.tsx	180	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
+step6	src/pages/settings/Profile/AgentAIPromptSection.tsx	182	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type 'KeyboardEvent'.
+step6	src/pages/settings/Wallet/PersonalCards/steps/PlaidConnectionStep.tsx	41	TS2304			IA	DOM type in shared type position	Cannot find name 'ErrorEvent'.
+step6	src/pages/settings/Wallet/PersonalCards/steps/PlaidConnectionStep.tsx	147	TS2304			IA	DOM type in shared type position	Cannot find name 'ErrorEvent'.
+step6	src/pages/workspace/companyCards/addNew/PlaidConnectionStep.tsx	115	TS2304			IA	DOM type in shared type position	Cannot find name 'ErrorEvent'.
+step6	src/pages/workspace/rules/AgentRules/AddAgentRuleWriteTab.tsx	61	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/AgentRules/AddAgentRuleWriteTab.tsx	61	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/AgentRules/AddAgentRuleWriteTab.tsx	63	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/AgentRules/EditAgentRulePage.tsx	61	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/AgentRules/EditAgentRulePage.tsx	61	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/AgentRules/EditAgentRulePage.tsx	63	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/DescribeRuleForm.tsx	265	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/DescribeRuleForm.tsx	265	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/pages/workspace/rules/DescribeRuleForm.tsx	266	TS2339			IA	DOM type in shared type position	Property 'preventDefault' does not exist on type '(KeyboardEvent | TextInputKeyPressEvent) & Record<"key", unknown>'.
+step6	src/types/modules/react-native-web-augmentation.ts	69	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'ViewStyle' incorrectly extends interface 'FlexStyle'.
+step6	src/types/modules/react-native-web-augmentation.ts	69	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'ViewStyle' incorrectly extends interface 'Readonly<Pick<WebStyle, WebOnlyStyleKey>>'.
+step6	src/types/modules/react-native-web-augmentation.ts	83	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextStyle' incorrectly extends interface 'Readonly<Pick<WebStyle, WebOnlyStyleKey>>'.
+step6	src/types/modules/react-native-web-augmentation.ts	83	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextStyle' incorrectly extends interface 'TextStyleAndroid'.
+step6	src/types/modules/react-native-web-augmentation.ts	83	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextStyle' incorrectly extends interface 'TextStyleIOS'.
+step6	src/types/modules/react-native-web-augmentation.ts	83	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextStyle' incorrectly extends interface 'ViewStyle'.
+step6	src/types/modules/react-native-web-augmentation.ts	87	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextProps' incorrectly extends interface 'Pick<TextProps, "tabIndex" | WebEventPropKey | WebOnlyViewPropKey>'.
+step6	src/types/modules/react-native-web-augmentation.ts	88	TS2430		yes	--	[hand] web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it	Interface 'TextInputProps' incorrectly extends interface 'ViewProps'.
+step6	src/types/onyx/UserLocation.ts	2	TS2304			--	DOM type in shared type position	Cannot find name 'GeolocationCoordinates'.
+step7	src/components/MultifactorAuthentication/useMFACancelOnEscape/index.ts	22	TS2584	yes		IA	web-only module used by shared code (issue names useMFACancelOnEscape)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/components/MultifactorAuthentication/useMFACancelOnEscape/index.ts	24	TS2584	yes		IA	web-only module used by shared code (issue names useMFACancelOnEscape)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/components/Tooltip/PopoverAnchorTooltip.tsx	17	TS2304	yes	yes	IA	[hand] R4 names PopoverAnchorTooltip's DOM check (R5 lists it too)	Cannot find name 'Node'.
+step7	src/components/Tooltip/PopoverAnchorTooltip.tsx	19	TS2358		yes	IA	[hand] R4 names PopoverAnchorTooltip's DOM check (R5 lists it too)	The left-hand side of an 'instanceof' expression must be of type 'any', an object type or a type parameter.
+step7	src/components/Tooltip/PopoverAnchorTooltip.tsx	19	TS2304	yes	yes	IA	[hand] R4 names PopoverAnchorTooltip's DOM check (R5 lists it too)	Cannot find name 'Node'.
+step7	src/hooks/useCopySelectionEvent.ts	13	TS2304	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'Node'.
+step7	src/hooks/useCopySelectionEvent.ts	15	TS2304	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'Node'.
+step7	src/hooks/useCopySelectionEvent.ts	16	TS2693	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	'Element' only refers to a type, but is being used as a value here.
+step7	src/hooks/useCopySelectionEvent.ts	21	TS2339	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'getSelection' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/hooks/useCopySelectionEvent.ts	34	TS2304	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'Node'.
+step7	src/hooks/useCopySelectionEvent.ts	43	TS2693	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	'HTMLInputElement' only refers to a type, but is being used as a value here.
+step7	src/hooks/useCopySelectionEvent.ts	43	TS2693	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	'HTMLTextAreaElement' only refers to a type, but is being used as a value here.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'selectionStart' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'selectionEnd' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'selectionStart' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	44	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'selectionEnd' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	47	TS2693	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	'HTMLElement' only refers to a type, but is being used as a value here.
+step7	src/hooks/useCopySelectionEvent.ts	47	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	47	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'isContentEditable' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	51	TS2339	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'getSelection' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/hooks/useCopySelectionEvent.ts	52	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	52	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'contains' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	52	TS18047			IA	follow-on (TS18047) of the file's step7 errors	'target' is possibly 'null'.
+step7	src/hooks/useCopySelectionEvent.ts	52	TS2812	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Property 'contains' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	82	TS2584	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	87	TS2584	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	89	TS2584	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	97	TS2584	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useCopySelectionEvent.ts	99	TS2584	yes		IA	web-only module used by shared code (issue names useCopySelectionEvent)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useListKeyboardNav.ts	57	TS2812	yes		IA	web-only module used by shared code (issue names useListKeyboardNav)	Property 'id' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useListKeyboardNav.ts	58	TS2812	yes		IA	web-only module used by shared code (issue names useListKeyboardNav)	Property 'id' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/hooks/useListKeyboardNav.ts	65	TS2304	yes		IA	web-only module used by shared code (issue names useListKeyboardNav)	Cannot find name 'Node'.
+step7	src/libs/KeyboardShortcut/isEnterWhileComposition.ts	20	TS2339		yes	IA	[hand] R4 names isEnterWhileComposition	Property 'keyCode' does not exist on type 'KeyboardEvent | React.KeyboardEvent<Element>'.
+step7	src/libs/KeyboardShortcut/isEnterWhileComposition.ts	28	TS2693	yes	yes	IA	[hand] R4 names isEnterWhileComposition	'KeyboardEvent' only refers to a type, but is being used as a value here.
+step7	src/libs/KeyboardShortcut/isEnterWhileComposition.ts	29	TS2339		yes	IA	[hand] R4 names isEnterWhileComposition	Property 'isComposing' does not exist on type 'KeyboardEvent | React.KeyboardEvent<Element>'.
+step7	src/libs/KeyboardShortcut/isEnterWhileComposition.ts	31	TS2339		yes	IA	[hand] R4 names isEnterWhileComposition	Property 'nativeEvent' does not exist on type 'KeyboardEvent | React.KeyboardEvent<Element>'.
+step7	src/libs/KeyboardShortcut/isEnterWhileComposition.ts	35	TS2339		yes	IA	[hand] R4 names isEnterWhileComposition	Property 'key' does not exist on type 'KeyboardEvent | React.KeyboardEvent<Element>'.
+step7	src/libs/Navigation/AppNavigator/Navigators/RightModalNavigator.tsx	241	TS2363		yes	IA	[hand] arithmetic on the RHP width helper's native return type (R4: RHP width helpers)	The right-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+step7	src/libs/Navigation/helpers/calculateWideRHPWidth/index.ts	7	TS2365		yes	IA	[hand] RHP width helper returns void on native; R4 lists "RHP width helpers return 0 instead of undefined" (value change)	Operator '+' cannot be applied to types 'void' and 'number'.
+step7	src/libs/UserMediaCache.ts	9	TS2304	no		IA	small DOM-only module reachable on native (not named in the issue)	Cannot find name 'caches'.
+step7	src/libs/UserMediaCache.ts	22	TS2304	no		IA	small DOM-only module reachable on native (not named in the issue)	Cannot find name 'caches'.
+step7	src/libs/UserMediaCache.ts	24	TS2304	no		IA	small DOM-only module reachable on native (not named in the issue)	Cannot find name 'caches'.
+step7	src/libs/UserMediaCache.ts	32	TS2304	no		IA	small DOM-only module reachable on native (not named in the issue)	Cannot find name 'caches'.
+step7	src/libs/UserMediaCache.ts	39	TS2304	no		IA	small DOM-only module reachable on native (not named in the issue)	Cannot find name 'caches'.
+step7	src/libs/clearWorkboxRecoveryCaches/index.ts	24	TS2304	yes		IA	web-only module used by shared code (issue names clearWorkboxRecoveryCaches)	Cannot find name 'caches'.
+step7	src/libs/clearWorkboxRecoveryCaches/index.ts	26	TS2304	yes		IA	web-only module used by shared code (issue names clearWorkboxRecoveryCaches)	Cannot find name 'caches'.
+step7	src/libs/clearWorkboxRecoveryCaches/index.ts	27	TS7006			IA	follow-on (TS7006) of the file's step7 errors	Parameter 'name' implicitly has an 'any' type.
+step7	src/libs/clearWorkboxRecoveryCaches/index.ts	27	TS2304	yes		IA	web-only module used by shared code (issue names clearWorkboxRecoveryCaches)	Cannot find name 'caches'.
+step7	src/libs/hadTabNavigation.ts	10	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	34	TS2812	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Property 'tagName' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	34	TS2812	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Property 'tagName' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	34	TS2812	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Property 'isContentEditable' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	45	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	46	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	47	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	50	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	51	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/hadTabNavigation.ts	52	TS2584	yes		IA	web-only module used by shared code (issue names hadTabNavigation)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/isHTMLElement.ts	3	TS2693	yes		IA	web-only module used by shared code (issue names isHTMLElement)	'HTMLElement' only refers to a type, but is being used as a value here.
+step7	src/libs/isHTMLElement.ts	3	TS2693	yes		IA	web-only module used by shared code (issue names isHTMLElement)	'HTMLElement' only refers to a type, but is being used as a value here.
+step7	src/libs/isHTMLElement.ts	3	TS18046			IA	follow-on (TS18046) of the file's step7 errors	'value' is of type 'unknown'.
+step7	src/libs/isInputAutoFilled.ts	14	TS2349		yes	IA	[hand] R4 names isInputAutoFilled	This expression is not callable.
+step7	src/libs/isInputAutoFilled.ts	14	TS2349		yes	IA	[hand] R4 names isInputAutoFilled	This expression is not callable.
+step7	src/libs/isInputAutoFilled.ts	16	TS2349		yes	IA	[hand] R4 names isInputAutoFilled	This expression is not callable.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	59	TS2304	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Cannot find name 'Node'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	59	TS2304		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Cannot find name 'ParentNode'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	78	TS2812	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'contains' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	81	TS2304	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Cannot find name 'Node'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	81	TS2304		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Cannot find name 'ParentNode'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	82	TS18049		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	'root' is possibly 'null' or 'undefined'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	82	TS2339		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'contains' does not exist on type 'KeyDownEventTarget'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	86	TS2812	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'parentElement' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	88	TS2812	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'querySelectorAll' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	91	TS2812	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'parentElement' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	108	TS18049		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	'toolbar' is possibly 'null' or 'undefined'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	108	TS2339		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Property 'querySelectorAll' does not exist on type 'KeyDownEventTarget'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	115	TS2345		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Argument of type 'unknown' is not assignable to parameter of type 'Element'.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	127	TS2693	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	'HTMLElement' only refers to a type, but is being used as a value here.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	151	TS2693	yes	yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	'Element' only refers to a type, but is being used as a value here.
+step7	src/libs/moveContextMenuFocusWithArrowKey.ts	157	TS2345		yes	IA	[hand] R4 names moveContextMenuFocusWithArrowKey	Argument of type 'Element | null' is not assignable to parameter of type 'Element'.
+step7	src/libs/unregisterServiceWorkers.ts	8	TS18046		yes	IA	[hand] web-only module (navigator.serviceWorker) reachable on native; not named in R4	'navigator.serviceWorker' is of type 'unknown'.
+step7	src/libs/unregisterServiceWorkers.ts	9	TS7006		yes	IA	[hand] web-only module (navigator.serviceWorker) reachable on native; not named in R4	Parameter 'registration' implicitly has an 'any' type.
+step7	src/pages/inbox/report/useShouldShowEnableNotificationsBanner.ts	37	TS2339	yes		IA	web-only module used by shared code (issue names useShouldShowEnableNotificationsBanner)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/pages/inbox/report/useShouldShowEnableNotificationsBanner.ts	39	TS2339	yes		IA	web-only module used by shared code (issue names useShouldShowEnableNotificationsBanner)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/pages/inbox/report/useShouldShowEnableNotificationsBanner.ts	44	TS2339	yes		IA	web-only module used by shared code (issue names useShouldShowEnableNotificationsBanner)	Property 'removeEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	29	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	29	TS7006		yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Parameter 'value' implicitly has an 'any' type.
+step7	src/setup/addUtilsToWindow.ts	35	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	36	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	38	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'setSupportToken' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	61	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	69	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	73	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	81	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	83	TS2345		yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Argument of type 'unknown' is not assignable to parameter of type 'OnyxEntry<ReportAction>'.
+step7	src/setup/addUtilsToWindow.ts	94	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	101	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	117	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	124	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	138	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	151	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	158	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'Onyx' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/setup/addUtilsToWindow.ts	168	TS2339	yes	yes	IA	[hand] R4: new addUtilsToWindow.native.ts no-op	Property 'transaction' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/utils/retryDynamicImport.ts	32	TS2304	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Cannot find name 'sessionStorage'.
+step7	src/utils/retryDynamicImport.ts	37	TS2304	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Cannot find name 'sessionStorage'.
+step7	src/utils/retryDynamicImport.ts	49	TS2304	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Cannot find name 'sessionStorage'.
+step7	src/utils/retryDynamicImport.ts	54	TS2304	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Cannot find name 'sessionStorage'.
+step7	src/utils/retryDynamicImport.ts	102	TS2339	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step7	src/utils/retryDynamicImport.ts	103	TS2339	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Property 'onLine' does not exist on type '{ readonly product: "ReactNative"; }'.
+step7	src/utils/retryDynamicImport.ts	109	TS2339	yes		IA	web-only module used by shared code (issue names retryDynamicImport)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/components/AutoCompleteSuggestions/index.tsx	91	TS2812	yes		IA	inline DOM branch in shared file (issue names AutoCompleteSuggestions)	Property 'onpointerdown' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/AutoCompleteSuggestions/index.tsx	91	TS7006			IA	follow-on (TS7006) of the file's step8 errors	Parameter 'e' implicitly has an 'any' type.
+step8	src/components/AutoCompleteSuggestions/index.tsx	97	TS2812	yes		IA	inline DOM branch in shared file (issue names AutoCompleteSuggestions)	Property 'onpointerdown' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/BaseMiniContextMenuItem.tsx	74	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseMiniContextMenuItem)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/BaseMiniContextMenuItem.tsx	75	TS2812	yes		IA	inline DOM branch in shared file (issue names BaseMiniContextMenuItem)	Property 'blur' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Button/Button.tsx	80	TS2693	yes		IA	inline DOM branch in shared file (issue names components/Button/)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/DialogLabelContext.tsx	64	TS2304	yes		IA	inline DOM branch in shared file (issue names DialogLabelContext)	Cannot find name 'MutationObserver'.
+step8	src/components/DialogLabelContext.tsx	67	TS2304	yes		IA	inline DOM branch in shared file (issue names DialogLabelContext)	Cannot find name 'MutationObserver'.
+step8	src/components/EmojiPicker/EmojiPicker.tsx	163	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'id' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Header/primitives/HeaderDownloadButton.tsx	43	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'blur' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/HeaderWithBackButton/index.tsx	268	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'blur' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/KeypadAmountEditor/layout/KeypadAmountLayout.tsx	64	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'closest' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/LHNOptionsList/OptionRowLHN/OptionRow/Pressable.tsx	155	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'blur' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/MenuItem/layout/MenuItemRoot.tsx	135	TS2693	no		IA	DOM use inside a larger shared file (not named in the issue)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/MenuItem/layout/MenuItemRoot.tsx	135	TS2693	no		IA	DOM use inside a larger shared file (not named in the issue)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/Modal/ReanimatedModal/index.tsx	97	TS2584	yes		IA	inline DOM branch in shared file (issue names ReanimatedModal)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Modal/ReanimatedModal/index.tsx	104	TS2584	yes		IA	inline DOM branch in shared file (issue names ReanimatedModal)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Navigation/FlatNavigationBar/hasKeyboardFocusIn.ts	5	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'querySelector' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Navigation/FlatNavigationBar/index.tsx	122	TS2339		yes	IA	[hand] inline DOM read (.matches) on a View ref; not named in R5	Property 'matches' does not exist on type 'View'.
+step8	src/components/Navigation/FlatNavigationBar/index.tsx	145	TS2339		yes	IA	[hand] inline DOM read (.matches) on a View ref; not named in R5	Property 'matches' does not exist on type 'View'.
+step8	src/components/Navigation/FlatNavigationBar/index.tsx	296	TS2322		yes	IA	[hand] inline DOM read (.matches) on a View ref; not named in R5	Type '{ isCollapsed: boolean; isSupportAgent: boolean; isRowVisible: boolean; isSwitcherVisible: boolean; showSwitcher: () => void; hideSwitcher: () => void; onSwitcherHidden: () => void; }' is not as
+step8	src/components/Navigation/FlatNavigationBar/isFocusMovingWithin.ts	9	TS2740		yes	IA	[hand] DOM node containment helper used inline by FlatNavigationBar; not named	Type 'HTMLElement' is missing the following properties from type 'ReadOnlyNode': childNodes, compareDocumentPosition, contains, firstChild, and 13 more.
+step8	src/components/Navigation/SearchSidebar.tsx	77	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'matches' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Navigation/SearchSidebar.tsx	77	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'querySelector' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/NumberWithSymbolForm.tsx	275	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'id' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ReportActionItem/TaskView.tsx	161	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'blur' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/SelectionButton.tsx	148	TS2693	yes		IA	inline DOM branch in shared file (issue names SelectionButton)	'KeyboardEvent' only refers to a type, but is being used as a value here.
+step8	src/components/SelectionButton.tsx	148	TS2693	yes		IA	inline DOM branch in shared file (issue names SelectionButton)	'KeyboardEvent' only refers to a type, but is being used as a value here.
+step8	src/components/SelectionButton.tsx	175	TS2339	yes		IA	inline DOM branch in shared file (issue names SelectionButton)	Property 'getSelection' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/components/SelectionButton.tsx	179	TS2693	yes		IA	inline DOM branch in shared file (issue names SelectionButton)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/SelectionButton.tsx	180	TS2812	yes		IA	inline DOM branch in shared file (issue names SelectionButton)	Property 'focus' does not exist on type 'EventTarget & Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	163	TS2693	no		IA	DOM use inside a larger shared file (not named in the issue)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/SelectionList/ListItemComposed/ListItemPressable.tsx	163	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'tagName' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/SettlementButton/AnimatedSettlementButton.tsx	152	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'getBoundingClientRect' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/Table/TableRow.tsx	386	TS2693	no		IA	DOM use inside a larger shared file (not named in the issue)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/Table/TableRow.tsx	386	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'tagName' does not exist on type 'EventTarget'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ThreeDotsMenu/index.tsx	42	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'ResizeObserver'.
+step8	src/components/ThreeDotsMenu/index.tsx	46	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'getBoundingClientRect' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ThreeDotsMenu/index.tsx	53	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'ResizeObserver'.
+step8	src/components/ThreeDotsMenu/index.tsx	56	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'isConnected' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ThreeDotsMenu/index.tsx	59	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'getBoundingClientRect' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ThreeDotsMenu/index.tsx	74	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'parentElement' does not exist on type 'HTMLElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	37	TS2584	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	62	TS2584	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	65	TS2584	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	352	TS2584	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	362	TS2693	no		IA	DOM use inside a larger shared file (not named in the issue)	'HTMLElement' only refers to a type, but is being used as a value here.
+step8	src/components/ValidateCodeInput.tsx	362	TS2584	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/ValidateCodeInput.tsx	384	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/components/ValidateCodeInput.tsx	387	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'removeEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	346	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	350	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	354	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLVideoElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	361	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	372	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	373	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	376	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	377	TS2584	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	499	TS18046			IA	follow-on (TS18046) of the file's step8 errors	'child.remove' is of type 'unknown'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	509	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLVideoElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	510	TS2339		yes	IA	[hand] R5 names BaseVideoPlayer	Property 'hasChildNodes' does not exist on type '(HTMLDivElement | View) & Record<"appendChild", unknown>'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	511	TS2339		yes	IA	[hand] R5 names BaseVideoPlayer	Property 'firstElementChild' does not exist on type '(HTMLDivElement | View) & Record<"appendChild", unknown>'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	513	TS18046			IA	follow-on (TS18046) of the file's step8 errors	'newParentRef.appendChild' is of type 'unknown'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	522	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLVideoElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	525	TS18046			IA	follow-on (TS18046) of the file's step8 errors	'originalParent.appendChild' is of type 'unknown'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	536	TS18046			IA	follow-on (TS18046) of the file's step8 errors	'child.remove' is of type 'unknown'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	552	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLVideoElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	555	TS18046			IA	follow-on (TS18046) of the file's step8 errors	'videoElement' is of type 'unknown'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	614	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	614	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	616	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLVideoElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	634	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	634	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	639	TS18047			IA	follow-on (TS18047) of the file's step8 errors	'videoPlayerElementParentRef.current' is possibly 'null'.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	643	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	643	TS2693	yes		IA	inline DOM branch in shared file (issue names BaseVideoPlayer)	'HTMLDivElement' only refers to a type, but is being used as a value here.
+step8	src/components/VideoPlayer/BaseVideoPlayer.tsx	644	TS18047			IA	follow-on (TS18047) of the file's step8 errors	'videoPlayerElementParentRef.current' is possibly 'null'.
+step8	src/components/VideoPlayerPreview/index.tsx	80	TS2584	yes		IA	inline DOM branch in shared file (issue names VideoPlayerPreview)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/components/withViewportOffsetTop.tsx	25	TS2339		yes	IA	[hand] R5 names withViewportOffsetTop	Property 'target' does not exist on type 'Event'.
+step8	src/components/withViewportOffsetTop.tsx	25	TS2304		yes	IA	[hand] R5 names withViewportOffsetTop	Cannot find name 'VisualViewport'.
+step8	src/components/withViewportOffsetTop.tsx	25	TS2339		yes	IA	[hand] R5 names withViewportOffsetTop	Property 'target' does not exist on type 'Event'.
+step8	src/hooks/useAutoFocusInput.ts	90	TS2584	yes		IA	inline DOM branch in shared file (issue names useAutoFocusInput)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/hooks/useAutoFocusInput.ts	90	TS2584	yes		IA	inline DOM branch in shared file (issue names useAutoFocusInput)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/hooks/useAutoFocusInput.ts	92	TS2584	yes		IA	inline DOM branch in shared file (issue names useAutoFocusInput)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/hooks/useRepairExperienceCookie.ts	32	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'sessionStorage'.
+step8	src/hooks/useRepairExperienceCookie.ts	36	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'sessionStorage'.
+step8	src/hooks/useRepairExperienceCookie.ts	40	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'sessionStorage'.
+step8	src/hooks/useRepairExperienceCookie.ts	51	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'sessionStorage'.
+step8	src/hooks/useRepairExperienceCookie.ts	54	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'sessionStorage'.
+step8	src/hooks/useShouldSignInThroughClassic.ts	34	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/DateUtils.ts	414	TS2584	yes		IA	inline DOM branch in shared file (issue names DateUtils)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/Navigation/AppNavigator/Navigators/MultifactorAuthenticationModalNavigator.tsx	243	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'parentElement' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/Navigation/AppNavigator/Navigators/MultifactorAuthenticationModalNavigator.tsx	243	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'parentElement' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/Navigation/AppNavigator/Navigators/RightModalNavigator.tsx	315	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'parentElement' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/Navigation/AppNavigator/Navigators/RightModalNavigator.tsx	315	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'parentElement' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/ReportUtils.ts	12505	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/actions/Link.ts	90	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/actions/Link.ts	101	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/actions/Link.ts	197	TS2339	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/actions/MarketingAttribution.ts	22	TS2339	yes		IA	inline DOM branch in shared file (issue names MarketingAttribution)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/actions/MarketingAttribution.ts	28	TS2339	yes		IA	inline DOM branch in shared file (issue names MarketingAttribution)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/fileDownload/FileUtils.ts	418	TS2322		yes	IA	[hand] R5 names FileUtils (Blob/File construction)	Type 'Uint8Array<ArrayBuffer>' is not assignable to type 'string | Blob'.
+step8	src/libs/fileDownload/FileUtils.ts	758	TS2345		yes	IA	[hand] R5 names FileUtils	Argument of type 'FileObject' is not assignable to parameter of type 'File & Pick<ImagePickerResponse, "height" | "width">'.
+step8	src/libs/fileDownload/FileUtils.ts	954	TS2304	yes		IA	inline DOM branch in shared file (issue names FileUtils)	Cannot find name 'createImageBitmap'.
+step8	src/libs/fileDownload/FileUtils.ts	958	TS2304	yes		IA	inline DOM branch in shared file (issue names FileUtils)	Cannot find name 'createImageBitmap'.
+step8	src/libs/fileDownload/FileUtils.ts	958	TS7006			IA	follow-on (TS7006) of the file's step8 errors	Parameter 'imageBitmap' implicitly has an 'any' type.
+step8	src/libs/fileDownload/FileUtils.ts	959	TS2584	yes		IA	inline DOM branch in shared file (issue names FileUtils)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/libs/fileDownload/FileUtils.ts	975	TS7006			IA	follow-on (TS7006) of the file's step8 errors	Parameter 'convertedBlob' implicitly has an 'any' type.
+step8	src/libs/fileDownload/FileUtils.ts	1004	TS2345		yes	IA	[hand] R5 names FileUtils	Argument of type 'unknown' is not assignable to parameter of type 'File'.
+step8	src/libs/telemetry/frameDrops/frameDropMonitor.ts	96	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'PerformanceObserver'.
+step8	src/libs/telemetry/frameDrops/frameDropMonitor.ts	546	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'PerformanceObserver'.
+step8	src/libs/telemetry/frameDrops/frameDropMonitor.ts	546	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'PerformanceObserver'.
+step8	src/libs/telemetry/frameDrops/frameDropMonitor.ts	549	TS2304	no		IA	DOM use inside a larger shared file (not named in the issue)	Cannot find name 'PerformanceObserver'.
+step8	src/libs/telemetry/frameDrops/frameDropMonitor.ts	549	TS7006			IA	follow-on (TS7006) of the file's step8 errors	Parameter 'list' implicitly has an 'any' type.
+step8	src/libs/telemetry/useAbsentPageSpan.ts	25	TS2339	yes		IA	inline DOM branch in shared file (issue names useAbsentPageSpan)	Property 'location' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+step8	src/libs/updateMultilineInputRange/index.ts	20	TS2812	no		-A	DOM use inside a larger shared file (not named in the issue)	Property 'setSelectionRange' does not exist on type 'HTMLInputElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/inbox/report/ReportActionCompose/ComposerEmojiPicker.tsx	52	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'id' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/inbox/report/ReportActionCompose/ComposerWithSuggestions.tsx	784	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'nodeName' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/inbox/report/ReportActionItemMessageEdit.tsx	406	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'id' does not exist on type 'Element'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/settings/Agents/Fields/DynamicEditPromptPage.tsx	90	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'value' does not exist on type 'HTMLTextAreaElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/settings/Agents/Fields/DynamicEditPromptPage.tsx	95	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'value' does not exist on type 'HTMLTextAreaElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/settings/Profile/Contacts/DynamicContactMethodDetailsPage.tsx	323	TS2304	yes		IA	inline DOM branch in shared file (issue names DynamicContactMethodDetailsPage)	Cannot find name 'getComputedStyle'.
+step8	src/pages/signin/LoginForm/BaseLoginForm.tsx	240	TS2812	no		IA	DOM use inside a larger shared file (not named in the issue)	Property 'scrollIntoView' does not exist on type 'HTMLDivElement'. Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/signin/SignInPageLayout/index.tsx	94	TS2584	yes		IA	inline DOM branch in shared file (issue names SignInPageLayout)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+step8	src/pages/signin/SignInPageLayout/index.tsx	96	TS2584	yes		IA	inline DOM branch in shared file (issue names SignInPageLayout)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+left-bare	src/libs/ActiveClientManager/index.ts	34	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'locks' does not exist on type '{ readonly product: "ReactNative"; }'.
+left-bare	src/libs/ActiveClientManager/index.ts	140	TS2552		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Cannot find name 'LockOptions'. Did you mean 'BlobOptions'?
+left-bare	src/libs/ActiveClientManager/index.ts	142	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'locks' does not exist on type '{ readonly product: "ReactNative"; }'.
+left-bare	src/libs/ActiveClientManager/index.ts	171	TS2304		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Cannot find name 'DOMException'.
+left-bare	src/libs/ActiveClientManager/index.ts	171	TS18046		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	'error' is of type 'unknown'.
+left-bare	src/libs/ActiveClientManager/index.ts	178	TS2584		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+left-bare	src/libs/ActiveClientManager/index.ts	183	TS2584		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+left-bare	src/libs/ActiveClientManager/index.ts	203	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'removeEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+left-bare	src/libs/ActiveClientManager/index.ts	221	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+left-bare	src/libs/ActiveClientManager/index.ts	224	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+left-bare	src/libs/ActiveClientManager/index.ts	224	TS7006		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Parameter 'event' implicitly has an 'any' type.
+left-bare	src/libs/ActiveClientManager/index.ts	225	TS2584		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'.
+left-bare	src/libs/ActiveClientManager/index.ts	241	TS2339		yes	--	[hand] known step 3 exclusion: the VCR bundle needs the bare file (handoff)	Property 'addEventListener' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+left-bare	src/pages/settings/Wallet/PersonalCards/steps/BankConnection/openBankConnection/index.tsx	2	TS2339		yes	--	[hand] known step 3 exclusion: dead bare fallback next to a .web file	Property 'open' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.
+left-bare	src/pages/workspace/companyCards/BankConnection/openBankConnection/index.tsx	2	TS2339		yes	--	[hand] known step 3 exclusion: dead bare fallback next to a .web file	Property 'open' does not exist on type 'typeof globalThis & { getPusherInstance?: (() => Pusher | null) | undefined; }'.

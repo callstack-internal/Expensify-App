@@ -1,0 +1,41 @@
+# file	line-or-*	bucket	why   (hand classification; read by classify.mjs)
+src/types/modules/react-native-web-augmentation.ts	*	unowned	web style/prop augmentation of react-native types does not compile in the native program (TS2430 x8); no issue file mentions it
+src/components/HTMLEngineProvider/HTMLRenderers/AccountManagerLinkRenderer.tsx	49	unowned	style typing: render-html NativeTextStyles vs augmented TextStyle (userSelect) - downstream of the web augmentation
+src/components/HTMLEngineProvider/HTMLRenderers/ConciergeLinkRenderer.tsx	81	unowned	style typing: NativeTextStyles vs augmented TextStyle (userSelect)
+src/components/HTMLEngineProvider/HTMLRenderers/MentionHereRenderer.tsx	22	unowned	style typing: augmented TextStyle (userSelect)
+src/components/HTMLEngineProvider/HTMLRenderers/MentionReportRenderer/index.tsx	83	unowned	style typing: augmented TextStyle (userSelect)
+src/components/HTMLEngineProvider/HTMLRenderers/RBRRenderer.tsx	27	unowned	style typing: NativeTextStyles vs augmented TextStyle (userSelect)
+src/components/HTMLEngineProvider/HTMLRenderers/ShortMentionRenderer.tsx	30	unowned	style typing: NativeTextStyles vs augmented TextStyle (userSelect)
+src/components/HTMLEngineProvider/HTMLRenderers/TransactionHistoryLinkRenderer.tsx	34	unowned	style typing: NativeTextStyles vs augmented TextStyle (userSelect)
+src/components/AnchorForCommentsOnly/BaseAnchorForCommentsOnly.tsx	75	unowned	style typing: augmented TextStyle.cursor (string) vs ViewStyle.cursor (CursorValue)
+src/pages/inbox/report/ReportActionItemThread.tsx	118	unowned	style typing: augmented TextStyle.cursor vs ViewStyle.cursor
+src/components/TextInput/TextInputMeasurement/index.tsx	34	unowned	style typing: TextStyle not assignable to ViewStyle under the augmentation
+src/hooks/useRestoreWorkspacesTabOnNavigate.ts	*	step4	native lastVisitedTabPathUtils returns a narrower type (never) than web; callers read .routes (+3 follow-on TS7006)
+src/libs/Navigation/AppNavigator/createWorkspaceNavigator/WorkspaceRouter.ts	*	step4	same lastVisitedTabPathUtils signature mismatch (+2 follow-on TS7006)
+src/libs/Navigation/helpers/calculateWideRHPWidth/index.ts	7	step7	RHP width helper returns void on native; R4 lists "RHP width helpers return 0 instead of undefined" (value change)
+src/libs/Navigation/AppNavigator/Navigators/RightModalNavigator.tsx	241	step7	arithmetic on the RHP width helper's native return type (R4: RHP width helpers)
+src/pages/iou/request/step/DistanceMapTabContent.tsx	106	step4	DraggableList native/web ref type disagree (ScrollView vs FlatList)
+src/components/Search/FilterComponents/AdvancedFilters/FilterList.tsx	170	step6	React/DOM MouseEventHandler in a shared prop type
+src/components/Form/FormProvider.tsx	527	step6	'in' check on nativeEvent of a DOM FocusEvent (relatedTarget)
+src/components/Composer/implementation/index.native.tsx	109	step5	BaseTextInputRef includes HTMLFormElement
+src/hooks/useReceiptScanDrop.tsx	135	step6	follow-on of DataTransferItem being unknown
+src/hooks/useReceiptScanDrop.tsx	138	step6	follow-on of DataTransferItem being unknown
+src/libs/unregisterServiceWorkers.ts	*	step7	web-only module (navigator.serviceWorker) reachable on native; not named in R4
+src/libs/fileDownload/FileUtils.ts	418	step8	R5 names FileUtils (Blob/File construction)
+src/libs/fileDownload/FileUtils.ts	758	step8	R5 names FileUtils
+src/libs/fileDownload/FileUtils.ts	1004	step8	R5 names FileUtils
+src/libs/moveContextMenuFocusWithArrowKey.ts	*	step7	R4 names moveContextMenuFocusWithArrowKey
+src/libs/KeyboardShortcut/isEnterWhileComposition.ts	*	step7	R4 names isEnterWhileComposition
+src/libs/isInputAutoFilled.ts	*	step7	R4 names isInputAutoFilled
+src/setup/addUtilsToWindow.ts	*	step7	R4: new addUtilsToWindow.native.ts no-op
+src/components/Tooltip/PopoverAnchorTooltip.tsx	*	step7	R4 names PopoverAnchorTooltip's DOM check (R5 lists it too)
+src/components/Navigation/FlatNavigationBar/index.tsx	*	step8	inline DOM read (.matches) on a View ref; not named in R5
+src/components/Navigation/FlatNavigationBar/isFocusMovingWithin.ts	*	step8	DOM node containment helper used inline by FlatNavigationBar; not named
+src/pages/inbox/report/ReportActionCompose/ComposerSendButton.tsx	61	step5	setAttribute on the Pressable ref (R2 lists setAttribute reads)
+src/pages/iou/request/step/DynamicIOURequestStepTime.tsx	43	step6	R3: missing Report import binds to DOM Report on web
+src/components/VideoPlayer/BaseVideoPlayer.tsx	510	step8	R5 names BaseVideoPlayer
+src/components/VideoPlayer/BaseVideoPlayer.tsx	511	step8	R5 names BaseVideoPlayer
+src/components/withViewportOffsetTop.tsx	25	step8	R5 names withViewportOffsetTop
+src/libs/ActiveClientManager/index.ts	*	renamed-excluded	known step 3 exclusion: the VCR bundle needs the bare file (handoff)
+src/pages/settings/Wallet/PersonalCards/steps/BankConnection/openBankConnection/index.tsx	*	renamed-excluded	known step 3 exclusion: dead bare fallback next to a .web file
+src/pages/workspace/companyCards/BankConnection/openBankConnection/index.tsx	*	renamed-excluded	known step 3 exclusion: dead bare fallback next to a .web file

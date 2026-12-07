@@ -1,0 +1,9 @@
+{
+    "extends": "./tsconfig.jest.json",
+    "compilerOptions": {
+        "incremental": false,
+        "tsBuildInfoFile": null,
+        "moduleSuffixes": [".ios", ".native", "", ".web"],
+        "customConditions": ["react-native-legacy-deep-imports", "browser"]
+    }
+}

@@ -17,6 +17,9 @@ src/components/Charts/PieChart/index.tsx -> src/components/Charts/PieChart/index
 src/components/Charts/SkiaWebChart/getSkiaWebUnsupportedReason.ts -> src/components/Charts/SkiaWebChart/getSkiaWebUnsupportedReason.web.ts
 src/components/Charts/SkiaWebChart/index.tsx -> src/components/Charts/SkiaWebChart/index.web.tsx
 src/components/Charts/components/ChartTooltipPortal/index.tsx -> src/components/Charts/components/ChartTooltipPortal/index.web.tsx
+src/components/CloudflareChallengeModal/CloudflareChallengeModal.tsx -> src/components/CloudflareChallengeModal/CloudflareChallengeModal.web.tsx
+src/components/CloudflareChallengeModal/TurnstileWidget/index.ts -> src/components/CloudflareChallengeModal/TurnstileWidget/index.web.ts
+src/components/CloudflareChallengeModal/useCloudflareChallengeModal/index.ts -> src/components/CloudflareChallengeModal/useCloudflareChallengeModal/index.web.ts
 src/components/Composer/implementation/index.tsx -> src/components/Composer/implementation/index.web.tsx
 src/components/DraggableList/SortableItem.tsx -> src/components/DraggableList/SortableItem.web.tsx
 src/components/DraggableList/index.tsx -> src/components/DraggableList/index.web.tsx
@@ -66,6 +69,7 @@ src/components/ResizeHandle/usePointerDrag.ts -> src/components/ResizeHandle/use
 src/components/SafeTriangle/index.tsx -> src/components/SafeTriangle/index.web.tsx
 src/components/Search/FilterDropdowns/SearchAdvancedFiltersPopup/index.tsx -> src/components/Search/FilterDropdowns/SearchAdvancedFiltersPopup/index.web.tsx
 src/components/Search/SearchList/BaseSearchList/index.tsx -> src/components/Search/SearchList/BaseSearchList/index.web.tsx
+src/components/Search/SearchList/BaseSearchList/useSearchListFocus.ts -> src/components/Search/SearchList/BaseSearchList/useSearchListFocus.web.ts
 src/components/Search/hooks/useFilterPanesKeyboardNavigation.ts -> src/components/Search/hooks/useFilterPanesKeyboardNavigation.web.ts
 src/components/Search/hooks/usePinnedScrollVariables/index.ts -> src/components/Search/hooks/usePinnedScrollVariables/index.web.ts
 src/components/Search/hooks/useSyncedHorizontalScroll/index.ts -> src/components/Search/hooks/useSyncedHorizontalScroll/index.web.ts

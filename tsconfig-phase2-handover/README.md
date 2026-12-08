@@ -30,17 +30,17 @@ Needed until the renames PR merges. New bare web-only files land on `main` every
 
     On the renames branch it has to report no unresolved import and no `.web` file reached.
 
-- **`renames-all-step3.txt`** is the list of the 225 renames in the PR.
+- **`renames-all-step3.txt`** is the list of the 229 renames in the PR.
 
 ## `steps-4-8/`: the errors left after the renames
 
-- **`classification.tsv`** has one row for each of the 649 native errors left after step 3 (measured 2026-12-07), with the step that removes it. Filter on the first column to get a step's file list.
+- **`classification.tsv`** has one row for each of the 650 native errors left after step 3 (measured 2026-12-08), with the step that removes it. Filter on the first column to get a step's file list.
 
     | Bucket | Errors | Files |
     | --- | --- | --- |
     | `step4` | 103 | 69 |
     | `step5` | 135 | 77 |
-    | `step6` | 157 | 59 |
+    | `step6` | 158 | 60 |
     | `step7` | 114 | 17 |
     | `step8` | 125 | 46 |
     | `left-bare` | 15 | 3 |

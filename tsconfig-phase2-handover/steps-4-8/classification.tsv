@@ -309,6 +309,7 @@ step6	src/libs/ReportUtils.ts	13545	TS2339			IA	DOM type in shared type position
 step6	src/libs/ReportUtils.ts	13550	TS2339			IA	DOM type in shared type position	Property 'ctrlKey' does not exist on type 'KeyboardEvent'.
 step6	src/libs/ReportUtils.ts	13550	TS2339			IA	DOM type in shared type position	Property 'metaKey' does not exist on type 'KeyboardEvent'.
 step6	src/libs/ReportUtils.ts	13554	TS2339			IA	DOM type in shared type position	Property 'code' does not exist on type 'KeyboardEvent'.
+step6	src/libs/actions/CloudflareChallenge.ts	41	TS2552		yes	IA	DOM type in shared type position	Cannot find name 'RequestCredentials'. Did you mean 'RequestCredentials_'?
 step6	src/libs/fileDownload/FileUtils.ts	999	TS2339			IA	DOM type in shared type position	Property 'dataTransfer' does not exist on type 'DragEvent'.
 step6	src/libs/hadTabNavigation.ts	16	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.
 step6	src/libs/hadTabNavigation.ts	19	TS2339			IA	DOM type in shared type position	Property 'key' does not exist on type 'KeyboardEvent'.

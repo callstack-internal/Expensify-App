@@ -1,4 +1,4 @@
-import useOnyx from '@hooks/useOnyx';
+import useOnyxState from '@hooks/useOnyxState';
 
 import {getReportActionBefore, getSortedReportActions, isReportActionUnread} from '@libs/ReportActionsUtils';
 import type {Ancestor} from '@libs/ReportUtils';
@@ -7,52 +7,61 @@ import {getAncestors, getParentReportChain} from '@libs/ReportUtils';
 import ONYXKEYS from '@src/ONYXKEYS';
 import type {Report, ReportAction, ReportActions} from '@src/types/onyx';
 
-import type {OnyxCollection, OnyxEntry} from 'react-native-onyx';
+import type {OnyxCollection, OnyxEntry, OnyxStateView} from 'react-native-onyx';
 
-/** Keeps only the parent reports of the given report that live in the reports collection */
-function selectAncestorReports(reports: OnyxCollection<Report>, report: OnyxEntry<Report>, reportDrafts: OnyxCollection<Report>): OnyxCollection<Report> {
-    const ancestorReports: OnyxCollection<Report> = {};
-    for (const {reportID} of getParentReportChain(report, reports, reportDrafts)) {
+type AncestorSource = {
+    reports: NonNullable<OnyxCollection<Report>>;
+    reportDrafts: NonNullable<OnyxCollection<Report>>;
+    reportActions: NonNullable<OnyxCollection<ReportActions>>;
+};
+
+/**
+ * Reads only the members of the ancestor chain (reports, drafts and report actions), so writes to unrelated reports and actions do not re-run the caller.
+ */
+function selectAncestorSource(state: OnyxStateView, report: OnyxEntry<Report>): AncestorSource {
+    // The state view answers a member key with a single subscription, which is the same lookup getParentReportChain does on a collection.
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion -- the state view is indexed by the same full keys a collection is
+    const lookup = state as unknown as OnyxCollection<Report>;
+    const source: AncestorSource = {reports: {}, reportDrafts: {}, reportActions: {}};
+    let isChainBroken = false;
+
+    for (const {reportID, reportActionID, report: ancestorReport} of getParentReportChain(report, lookup, lookup)) {
         const reportKey = `${ONYXKEYS.COLLECTION.REPORT}${reportID}` as const;
-        const ancestorReport = reports?.[reportKey];
-        if (ancestorReport) {
-            ancestorReports[reportKey] = ancestorReport;
+        const ancestorReportFromCollection = state[reportKey];
+        if (ancestorReportFromCollection) {
+            source.reports[reportKey] = ancestorReportFromCollection;
+        } else {
+            const draftKey = `${ONYXKEYS.COLLECTION.REPORT_DRAFT}${reportID}` as const;
+            source.reportDrafts[draftKey] = state[draftKey];
         }
-    }
-    return ancestorReports;
-}
 
-/** Keeps only the parent report actions the given report was created from, up the chain, and the action before each one */
-function selectAncestorReportActions(
-    reportActions: OnyxCollection<ReportActions>,
-    report: OnyxEntry<Report>,
-    ancestorReports: OnyxCollection<Report>,
-    reportDrafts: OnyxCollection<Report>,
-): OnyxCollection<ReportActions> {
-    const ancestorReportActions: OnyxCollection<ReportActions> = {};
-    for (const {reportID, reportActionID, report: ancestorReport} of getParentReportChain(report, ancestorReports, reportDrafts)) {
+        if (isChainBroken) {
+            continue;
+        }
+
         const reportActionsKey = `${ONYXKEYS.COLLECTION.REPORT_ACTIONS}${reportID}` as const;
-        const parentReportActions = reportActions?.[reportActionsKey];
+        const parentReportActions = state[reportActionsKey];
         const ancestorReportAction = parentReportActions?.[reportActionID];
 
         // getAncestors stops at the first missing action, so nothing above it is shown and none of it needs to re-render the caller.
         if (!ancestorReportAction) {
-            break;
+            isChainBroken = true;
+            continue;
         }
 
         // A read ancestor never shows the new marker, so the action before it can't change anything and isn't worth sorting for.
         if (!isReportActionUnread(ancestorReportAction, ancestorReport.lastReadTime)) {
-            ancestorReportActions[reportActionsKey] = {[reportActionID]: ancestorReportAction};
+            source.reportActions[reportActionsKey] = {[reportActionID]: ancestorReportAction};
             continue;
         }
 
         // The new marker on an ancestor also depends on the action before it, so a change to that action has to re-render too.
         const {previousReportAction} = getReportActionBefore(getSortedReportActions(Object.values(parentReportActions ?? {})), reportActionID);
-        ancestorReportActions[reportActionsKey] = previousReportAction
+        source.reportActions[reportActionsKey] = previousReportAction
             ? {[previousReportAction.reportActionID]: previousReportAction, [reportActionID]: ancestorReportAction}
             : {[reportActionID]: ancestorReportAction};
     }
-    return ancestorReportActions;
+    return source;
 }
 
 /**
@@ -64,14 +73,8 @@ function selectAncestorReportActions(
  */
 
 function useAncestors(report: OnyxEntry<Report>, shouldExcludeAncestorReportActionCallback: (reportAction: ReportAction, isFirstAncestor: boolean) => boolean = () => false): Ancestor[] {
-    const [reportDraftCollection] = useOnyx(ONYXKEYS.COLLECTION.REPORT_DRAFT);
-
-    // The selectors keep only the ancestor chain, so writes to unrelated reports and actions do not re-render the caller.
-    const [ancestorReports] = useOnyx(ONYXKEYS.COLLECTION.REPORT, {selector: (reports) => selectAncestorReports(reports, report, reportDraftCollection)});
-    const [ancestorReportActions] = useOnyx(ONYXKEYS.COLLECTION.REPORT_ACTIONS, {
-        selector: (reportActions) => selectAncestorReportActions(reportActions, report, ancestorReports, reportDraftCollection),
-    });
-    return getAncestors(report, ancestorReports, reportDraftCollection, ancestorReportActions, shouldExcludeAncestorReportActionCallback);
+    const ancestorSource = useOnyxState((state) => selectAncestorSource(state, report));
+    return getAncestors(report, ancestorSource.reports, ancestorSource.reportDrafts, ancestorSource.reportActions, shouldExcludeAncestorReportActionCallback);
 }
 
 export default useAncestors;

@@ -1,0 +1,16 @@
+name: zz setup probe
+
+on:
+  push:
+    branches: [ci/docs-export-ignore-probe-*]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        n: [1, 2, 3, 4, 5, 6]
+    steps:
+      - if: false
+        uses: $/.github/actions/composite/setupNode
+      - run: echo done

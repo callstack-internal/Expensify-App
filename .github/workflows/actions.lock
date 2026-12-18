@@ -355,6 +355,10 @@ workflows:
     '.github/workflows/verifySignedCommits.yml': []
     '.github/workflows/welcome.yml':
         - 'useblacksmith/checkout@v1.7.0'
+    '.github/workflows/zzSetupProbe.yml':
+        - 'actions/cache@v5.0.1'
+        - 'actions/checkout@v6.0.2'
+        - 'actions/setup-node@v6.1.0'
 dependencies:
     '1password/install-cli-action@8d006a0d0a4fd505af7f7ce589e7f768385ff5e4':
         ref: 'v3.0.0'
@@ -377,6 +381,11 @@ dependencies:
         owner_id: 8043276
         repo_id: 202563790
     'actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb':
+        ref: 'v5.0.1'
+        commit: 'sha1-9255dc7a253b0ccc959486e2bca901246202afeb'
+        owner_id: 44036562
+        repo_id: 215566462
+    'actions/cache@v5.0.1':
         ref: 'v5.0.1'
         commit: 'sha1-9255dc7a253b0ccc959486e2bca901246202afeb'
         owner_id: 44036562

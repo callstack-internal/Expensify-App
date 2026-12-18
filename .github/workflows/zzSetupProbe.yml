@@ -1,0 +1,27 @@
+name: zz setup probe
+
+on:
+  push:
+    branches: [ci/docs-export-ignore-probe-*]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        variant: [download, cached]
+        n: [1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v6.0.2
+        with:
+          sparse-checkout: .nvmrc
+      - id: nvmrc
+        run: echo "version=$(cat .nvmrc)" >> "$GITHUB_OUTPUT"
+      - if: matrix.variant == 'cached'
+        uses: actions/cache@v5.0.1
+        with:
+          path: ${{ runner.tool_cache }}/node/${{ steps.nvmrc.outputs.version }}
+          key: ${{ runner.os }}-${{ runner.arch }}-node-${{ steps.nvmrc.outputs.version }}
+      - uses: actions/setup-node@v6.1.0
+        with:
+          node-version-file: .nvmrc

@@ -1,0 +1,7 @@
+diff --git a/.gitattributes b/.gitattributes
+index d42ff18354d..d4b31425fd6 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -1 +1,2 @@
+ *.pbxproj -text
++/docs export-ignore

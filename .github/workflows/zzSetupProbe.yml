@@ -1,0 +1,13 @@
+name: zz setup probe
+
+on:
+  push:
+    branches: [ci/docs-export-ignore-probe-*]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6.0.2
+      - uses: $/.github/actions/composite/setupNode
+      - run: node --version && which node

@@ -9,8 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        n: [1, 2, 3, 4, 5, 6]
+        n: [1, 2, 3]
     steps:
-      - if: false
-        uses: $/.github/actions/composite/setupNode
-      - run: echo done
+      - uses: actions/checkout@v6.0.2
+      - uses: ./.github/actions/composite/setupNode

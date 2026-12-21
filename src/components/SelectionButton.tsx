@@ -4,6 +4,7 @@ import useTheme from '@hooks/useTheme';
 import useThemeStyles from '@hooks/useThemeStyles';
 
 import type {ForwardedFSClassProps} from '@libs/Fullstory/types';
+import getKeyboardEvent from '@libs/getKeyboardEvent';
 
 import type {Color, ThemeColors} from '@styles/theme/types';
 import variables from '@styles/variables';
@@ -190,7 +191,7 @@ function SelectionButton({
         event.preventDefault();
 
         // On web the native event is the DOM keyboard event. React Native's own key events are not DOM events, so those press without one.
-        const keyboardEvent = typeof KeyboardEvent !== 'undefined' && event.nativeEvent instanceof KeyboardEvent ? event.nativeEvent : undefined;
+        const keyboardEvent = getKeyboardEvent(event.nativeEvent);
         onPress(keyboardEvent);
     };
 

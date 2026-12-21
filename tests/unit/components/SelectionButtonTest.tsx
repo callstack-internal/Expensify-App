@@ -2,6 +2,8 @@ import {render} from '@testing-library/react-native';
 
 import SelectionButton from '@components/SelectionButton';
 
+import type * as GetKeyboardEvent from '@libs/getKeyboardEvent/index.web';
+
 import CONST from '@src/CONST';
 
 import React from 'react';
@@ -27,6 +29,8 @@ type CapturedPressableProps = {
 };
 
 const capturedProps: {current: CapturedPressableProps | null} = {current: null};
+// Jest resolves the native helper, which never returns a DOM event. These tests cover the web key path.
+jest.mock('@libs/getKeyboardEvent', () => jest.requireActual<typeof GetKeyboardEvent>('@libs/getKeyboardEvent/index.web'));
 jest.mock('@components/Pressable/PressableWithFeedback', () => ({
     __esModule: true,
     default: (props: CapturedPressableProps) => {

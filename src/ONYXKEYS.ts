@@ -1662,6 +1662,15 @@ const ONYXKEYS = {
         RAM_ONLY_APPROVAL_RULES_BY_POLICY_ID: 'approvalRulesByPolicyID',
     },
 
+    /**
+     * Reverse lookups that Onyx keeps up to date, declared in `src/libs/OnyxIndexes.ts`. Each is read like a
+     * collection whose members are the groups: `${indexKey}${groupKey}` holds the IDs of the members in that group.
+     */
+    INDEXES: {
+        /** The group key is the report a transaction is shown on, which differs from its `reportID` after a failed reject. */
+        TRANSACTION_IDS_BY_FILING_REPORT_ID: 'transactionIDsByFilingReportID_',
+    },
+
     /** Stores HybridApp specific state required to interoperate with OldDot */
     HYBRID_APP: 'hybridApp',
 } as const;
@@ -1819,6 +1828,7 @@ type OnyxFormDraftValuesMapping = {
 };
 
 type OnyxCollectionValuesMapping = {
+    [ONYXKEYS.INDEXES.TRANSACTION_IDS_BY_FILING_REPORT_ID]: readonly string[];
     [ONYXKEYS.COLLECTION.AGENT]: OnyxTypes.Agent;
     [ONYXKEYS.COLLECTION.ATTACHMENT]: OnyxTypes.Attachment;
     [ONYXKEYS.COLLECTION.DOMAIN]: OnyxTypes.Domain;
